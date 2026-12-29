@@ -1,68 +1,149 @@
-<html>
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <!-- Link the style sheet here -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Best Cars Dealership</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/bootstrap.min.css">
 </head>
-<div>
-  <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
     <div class="container-fluid">
-      <h2 style="padding-right: 5%;">Dealerships</h2>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarText">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link" style="font-size: larger;" aria-current="page" href="/">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" style="font-size: larger;" href="/about">About Us</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" style="font-size: larger;" href="/contact">Contact Us</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-  
-    <div class="card" style="width: 80%;margin: auto; margin-top:5%;">
-      <div class="banner" name="about-header">
-      <!-- Insert header information here -->
-      </div>
-      <div style="display: flex;flex-direction: row; margin:auto">
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
-        <div class="card-body">
-          <p class="title">Person1</p>
-          <p>Person1 Title</p>
-          <p class="card-text">Some text that explains the person1 in about 2 short sentences</p>
-          <p>person1@example.com</p>
-        </div>
-      </div>
+        <a class="navbar-brand fw-bold" href="/">Best Cars Dealership</a>
 
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
-        <div class="card-body">
-          <p class="title">Person2</p>
-          <p>Person2 Title</p>
-          <p class="card-text">Some text that explains the person2 in about 2 short sentences</p>
-          <p>person2@example.com</p>
-        </div>
-      </div>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarText">
+            <span class="navbar-toggler-icon"></span>
+        </button>
 
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
-        <div class="card-body">
-          <p class="title">Person3</p>
-          <p>Person3 Title</p>
-          <p class="card-text">Some text that explains the person3 in about 2 short sentences</p>
-          <p>person3@example.com</p>
+        <div class="collapse navbar-collapse" id="navbarText">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="/">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="/about/">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/contact/">Contact Us</a>
+                </li>
+            </ul>
         </div>
-      </div>
     </div>
-    </div>
-    </div>
-    
-</div>
+</nav>
 
+<section class="about-section">
+    <div class="about-content">
+        <h1>Welcome to Best Cars Dealership</h1>
+
+        <p>
+            At Best Cars Dealership, we believe finding the right car
+            should be an enjoyable and stress-free experience.
+            We offer a wide selection of quality domestic and imported
+            vehicles to meet different customer needs and budgets.
+        </p>
+
+        <p>
+            Our dedicated team focuses on providing reliable vehicles,
+            transparent pricing and friendly customer service.
+            From choosing your vehicle to completing your purchase,
+            we are here to help you every step of the way.
+        </p>
+
+        <div class="about-highlights">
+            <span>✓ Quality Vehicles</span>
+            <span>✓ Competitive Prices</span>
+            <span>✓ Customer Satisfaction</span>
+        </div>
+    </div>
+</section>
+
+<section class="team-section">
+
+    <div class="team-heading">
+        <h2>Meet Our Team</h2>
+        <p>
+            Get to know the dedicated professionals behind
+            Best Cars Dealership.
+        </p>
+    </div>
+
+    <div class="team-container">
+
+        <div class="team-card">
+            <img
+                src="https://randomuser.me/api/portraits/men/32.jpg"
+                alt="Arjun - Sales Manager">
+
+            <div class="card-body">
+                <h3>Arjun G.</h3>
+                <h5>Sales Manager</h5>
+
+                <p>
+                    Arjun assists customers in finding vehicles
+                    that match their preferences and budgets.
+                    He believes in honest advice and excellent service.
+                </p>
+
+                <a href="mailto:arjun@bestcars.com">
+                    arjun@bestcars.com
+                </a>
+            </div>
+        </div>
+        <div class="team-card">
+            <img
+                src="https://randomuser.me/api/portraits/women/44.jpg"
+                alt="Priya - Customer Relations Executive">
+
+            <div class="card-body">
+                <h3>Priya S.</h3>
+                <h5>Customer Relations Executive</h5>
+
+                <p>
+                    Priya helps customers with enquiries,
+                    vehicle information and purchase-related
+                    assistance to ensure a smooth experience.
+                </p>
+
+                <a href="mailto:priya@bestcars.com">
+                    priya@bestcars.com
+                </a>
+            </div>
+        </div>
+
+        <div class="team-card">
+            <img
+                src="https://randomuser.me/api/portraits/men/46.jpg"
+                alt="Rahul - Service Manager">
+
+            <div class="card-body">
+                <h3>Rahul K.</h3>
+                <h5>Service Manager</h5>
+
+                <p>
+                    Rahul coordinates vehicle inspections
+                    and after-sales assistance, helping customers
+                    enjoy a reliable ownership experience.
+                </p>
+
+                <a href="mailto:rahul@bestcars.com">
+                    rahul@bestcars.com
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer class="about-footer">
+    <p>© 2026 Best Cars Dealership. All Rights Reserved.</p>
+</footer>
+
+</body>
 </html>
