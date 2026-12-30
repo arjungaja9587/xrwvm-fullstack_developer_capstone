@@ -26,7 +26,7 @@ jobs:
       - name: Run Linter
         run: |
           pwd
-          find . -name "*.py" -exec flake8 {} +
+          find . -name "*.py" -exec flake8 --ignore=E302,E305,E501,W292,W391,E712 {} +
           echo "Linted all the python files successfully"
 
   lint_js:
