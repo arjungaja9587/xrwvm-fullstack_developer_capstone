@@ -1,4 +1,3 @@
-
 from django.urls import path
 from django.conf.urls.static import static
 from django.conf import settings
@@ -17,7 +16,7 @@ urlpatterns = [
 
     # Dealerships
     path(
-        route='get_dealers',
+        route='get_dealers/',
         view=views.get_dealerships,
         name='get_dealers'
     ),
