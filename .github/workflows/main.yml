@@ -43,5 +43,5 @@ jobs:
         run: npm install jshint --global
       - name: Run Linter
         run: |
-          find ./server/database -name "*.js" -exec jshint {} +
+          find ./server/database -name "*.js" -exec jshint --config ./server/database/.jshintrc {} +
           echo "Linted all the js files successfully"
